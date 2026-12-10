@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devika Group News | Latest Press Coverage &amp; Media Updates</title>
+    <meta name="description" content="Read the latest Devika Group news: press coverage of Vibe 110 Noida, Sadar Bazaar and Vrindavan, plus real estate insights from Ankit Aggarwal.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<!-- ===== Sirf is page ke styles — sab tumhare styles.css ke variables use karte hain ===== -->
+<style>
+  /* Featured-in strip */
+  .press-featured { background: var(--ivory-warm); border-bottom: 1px solid var(--ash); padding: 2.2rem 0; }
+  .press-featured .container { display: flex; align-items: center; justify-content: center; gap: 2.5rem; flex-wrap: wrap; }
+  .press-featured .section-label { color: var(--stone); }
+  .press-featured ul { display: flex; gap: 2.8rem; flex-wrap: wrap; justify-content: center; }
+  .press-featured li { font-family: var(--font-display); font-size: 1.15rem; font-style: italic; color: var(--obsidian); opacity: .7; }
+
+  /* Tabs */
+  .press-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.5rem; }
+  .press-tab {
+    display: inline-flex; align-items: center; gap: .7rem;
+    padding: .85rem 1.6rem;
+    font-family: var(--font-body); font-size: .72rem; font-weight: 500;
+    letter-spacing: .18em; text-transform: uppercase; white-space: nowrap;
+    color: var(--smoke); background: transparent;
+    border: 1px solid var(--ash); cursor: pointer;
+    transition: all var(--medium);
+  }
+  .press-tab:hover { border-color: var(--gold); color: var(--gold); }
+  .press-tab .count {
+    font-family: var(--font-display); font-size: .85rem; letter-spacing: 0;
+    color: var(--gold); transition: color var(--medium);
+  }
+  .press-tab.active { background: var(--obsidian); border-color: var(--obsidian); color: var(--white); }
+  .press-tab.active .count { color: var(--gold-light); }
+
+  .press-intro { text-align: center; color: var(--stone); max-width: 600px; margin: 0 auto 3.5rem; min-height: 1.75em; font-size: .95rem; }
+
+  /* Press cards — site jaisa joined-grid look */
+  .press-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    border-top: 1.5px solid var(--ash); border-left: 1.5px solid var(--ash);
+  }
+  .press-card {
+    background: var(--ivory);
+    border-right: 1.5px solid var(--ash); border-bottom: 1.5px solid var(--ash);
+    padding: 2.6rem 2.4rem 2.2rem;
+    display: flex; flex-direction: column;
+    position: relative;
+    transition: background var(--medium);
+    animation: fadeUp .6s var(--ease) both;
+  }
+  .press-card:hover { background: var(--white); }
+  .press-card::after {
+    content: ''; position: absolute; bottom: -1.5px; left: 2.4rem; right: 2.4rem; height: 2px;
+    background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform var(--medium);
+  }
+  .press-card:hover::after { transform: scaleX(1); }
+  .press-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+  .press-pub { font-family: var(--font-display); font-size: 1.15rem; font-weight: 500; color: var(--obsidian); line-height: 1.3; }
+  .press-num { font-family: var(--font-display); font-size: 2.2rem; color: var(--gold-pale); line-height: 1; }
+  .press-cat { font-size: .68rem; font-weight: 500; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-top: .5rem; display: block; }
+  .press-title { font-family: var(--font-display); font-size: 1.28rem; font-weight: 400; line-height: 1.45; color: var(--smoke); margin: 1.6rem 0 2rem; flex: 1; }
+  .press-card .project-link { border-top: 1px solid var(--ash); padding-top: 1.4rem; }
+
+  @media (max-width: 992px) {
+    .press-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 768px) {
+    .press-tabs { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; margin: 0 -1.5rem 1.5rem; padding: 0 1.5rem .5rem; scrollbar-width: none; }
+    .press-tabs::-webkit-scrollbar { display: none; }
+    .press-grid { grid-template-columns: 1fr; }
+    .press-card { padding: 2.2rem 1.8rem 1.8rem; }
+    .press-card::after { left: 1.8rem; right: 1.8rem; }
+    .press-featured ul { gap: 1.2rem 2rem; }
+  }
+  @media (max-width: 480px) {
+    .press-tabs { margin: 0 -1.25rem 1.5rem; padding: 0 1.25rem .5rem; }
+    .page-header .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .page-header .stat-item { padding: 1.8rem 1rem; border-bottom: 1px solid rgba(184,145,63,0.15); }
+    .page-header .stat-number { font-size: 2.4rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header class="header" id="header">
+    <div class="header-inner">
+        <a href="index.html" class="logo">
+            <div class="logo-monogram">D</div>
+            <div class="logo-text">Devika <span>Group</span></div>
+        </a>
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="devika-sadar-bazar-delhi.html" class="nav-link">Sadar Bazaar</a>
+            <a href="devika-vibe-110-noida.html" class="nav-link">Vibe 110</a>
+            <a href="reviews.html" class="nav-link">Reviews</a>
+            <a href="media.html" class="nav-link active">Media</a>
+        </nav>
+        <div class="mobile-toggle" aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</header>
+<span class="nav-close" aria-label="Close menu">✕</span>
+
+<!-- ===== PAGE HEADER ===== -->
+<section class="page-header">
+  <div class="container">
+    <div class="page-header-content">
+      <div class="page-badge"><span>Media &amp; Press · Est. 1954</span></div>
+      <h1 class="page-title">Devika Group <em class="text-gold">in the News</em></h1>
+      <p class="page-subtitle">Seven decades of landmark development, told through the voices of India's leading publications — from leadership insights to project milestones.</p>
+    </div>
+
+    <div class="stats-grid" style="margin-top:4rem; position:relative; z-index:2;">
+      <div class="stat-item"><span class="stat-number" id="statArticles">16</span><span class="stat-label">Press Features</span></div>
+      <div class="stat-item"><span class="stat-number" id="statPubs">12</span><span class="stat-label">Publications</span></div>
+      <div class="stat-item"><span class="stat-number" id="statCats">5</span><span class="stat-label">Story Categories</span></div>
+      <div class="stat-item"><span class="stat-number">70+</span><span class="stat-label">Years of Legacy</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AS FEATURED IN ===== -->
+<section class="press-featured">
+  <div class="container">
+    <span class="section-label">As Featured In</span>
+    <ul>
+      <li>Times of India</li>
+      <li>Business Standard</li>
+      <li>Mid-Day</li>
+      <li>The Wire</li>
+      <li>Lokmat Times</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== PRESS COVERAGE ===== -->
+<section class="section-padding">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Press Coverage</span>
+      <span class="rule"></span>
+      <h2 class="section-title">Stories That Build <em class="text-gold">Our Legacy</em></h2>
+    </div>
+
+    <div class="press-tabs" id="pressTabs" role="tablist"></div>
+    <p class="press-intro" id="pressIntro"></p>
+    <div class="press-grid" id="pressGrid" role="tabpanel"></div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-content reveal">
+      <span class="eyebrow">Media Enquiries</span>
+      <h2 class="cta-title">Write About <em class="text-gold">Devika Group</em></h2>
+      <p class="cta-subtitle">For interviews, press releases or information about our projects, our team is happy to help.</p>
+      <div class="cta-buttons">
+        <a href="mailto:sales@devikagroup.com" class="btn btn-primary">Contact Our Team</a>
+        <a href="reviews.html" class="btn btn-secondary">Client Stories</a>
+      </div>
+      <div class="cta-divider"></div>
+      <div class="contact-info">
+        <a href="tel:+919818360361" class="contact-item"><span class="contact-icon">📞</span>+91 9818360361</a>
+        <a href="mailto:sales@devikagroup.com" class="contact-item"><span class="contact-icon">✉️</span>sales@devikagroup.com</a>
+        <span class="contact-item"><span class="contact-icon">📍</span>New Delhi, India</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="logo-text">Devika <span>Group</span></span>
+                <p class="footer-description">India's premier real estate builder and developer with a legacy spanning over 70 years. Consistently delivering world-class commercial and residential projects across Delhi-NCR since 1954.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link">f</a>
+                    <a href="#" class="social-link">in</a>
+                    <a href="#" class="social-link">𝕏</a>
+                    <a href="#" class="social-link">▶</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h5 class="footer-title">Navigation</h5>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="devika-sadar-bazar-delhi.html">Sadar Bazaar</a></li>
+                    <li><a href="devika-vibe-110-noida.html">Vibe 110</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="media.html">Media</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h5 class="footer-title">Portfolio</h5>
+                <ul class="footer-links">
+                    <li><a href="devika-sadar-bazar-delhi.html">Devika Sadar Bazaar</a></li>
+                    <li><a href="devika-vibe-110-noida.html">Devika Vibe 110</a></li>
+                    <li><a href="#">Devika Tower, Nehru Place</a></li>
+                    <li><a href="#">Devika Skypers, Raj Nagar</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h5 class="footer-title">Contact</h5>
+                <ul class="footer-links">
+                    <li><a href="tel:+919818360361">+91 9818360361</a></li>
+                    <li><a href="mailto:sales@devikagroup.com">sales@devikagroup.com</a></li>
+                    <li><a href="#">Headquarters: New Delhi</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Devika Group. All Rights Reserved.</p>
+            <p>Established 1954 &nbsp;·&nbsp; New Delhi</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+/* ============================================================
+   PRESS DATA — naya article add karna ho to bas yahan ek line jodo.
+   cat: leadership | brand | vrindavan | noida | sadar
+   (ek article 2 tabs mein dikhana ho to dono likho)
+   ============================================================ */
+const ARTICLES = [
+  // Leadership — Ankit Aggarwal
+  { pub:"The Daily Guardian", cat:["leadership"], title:"Beyond Seven Decades: Ankit Aggarwal on Devika Group's Legacy, Evolution and Future Growth Plans", url:"https://thedailyguardian.com/india/beyond-seven-decades-ankit-aggarwal-on-devika-groups-legacy-evolution-and-future-growth-plans-776349/" },
+  { pub:"Construction Week", cat:["leadership"], title:"Real Estate vs Gold: What Is the Right Investment Option for Women?", url:"https://www.constructionweekonline.in/people/real-estate-vs-gold-what-is-the-right-investment-option-for-women" },
+  { pub:"Construction Week", cat:["leadership"], title:"Why Commercial Real Estate Will Lead Investments in 2023", url:"https://www.constructionweekonline.in/people/why-commercial-real-estate-will-lead-investments-in-2023" },
+  { pub:"Construction Week", cat:["leadership"], title:"With a Modest Rs 300–350, One Can Buy a Single REIT", url:"https://www.constructionweekonline.in/people/with-a-modest-rs-300-350-one-can-buy-a-single-reit-and-get-active-in-the-real-estate-biz" },
+  { pub:"Ten News", cat:["leadership"], title:"Real Estate Bill to Pile Up Difficulties for the Sector", url:"https://tennews.in/real-estate-bill-to-pile-up-difficulties-for-the-sector/ankit-aggarwal-cmd-devika-group/" },
+  { pub:"Projects Mirror", cat:["leadership","vrindavan"], title:"The New Address for Peaceful Living: Why Homebuyers Are Flocking to Vrindavan", url:"https://projectsmirror.net/the-new-address-for-peaceful-living-why-homebuyers-are-flocking-to-vrindavan-by-ankit-aggarwal-director-devika-group/" },
+
+  // Brand
+  { pub:"Lokmat Times", cat:["brand"], title:"Devika Group: A Legacy of Over 70 Years in Real Estate", url:"https://www.lokmattimes.com/business/devika-group-a-legacy-of-over-70-years-in-real-estate-a001/" },
+  { pub:"Ahmedabad Mirror", cat:["brand"], title:"Devika Group: A Legacy of Over 70 Years in Real Estate", url:"https://www.ahmedabadmirror.com/devika-group-a-legacy-of-over-70-years-in-real-estate/81924750.html" },
+  { pub:"First India", cat:["brand"], title:"Devika Group: A Legacy of Over 70 Years in Real Estate", url:"https://firstindia.co.in/news/press-releases/devika-group-a-legacy-of-over-70-years-in-real-estate-1792766307" },
+  { pub:"IssueWire", cat:["brand"], title:"Devika Group: From Building Landmarks to Creating Legacy", url:"https://www.issuewire.com/devika-group-from-building-landmarks-to-creating-legacy-1786508441534527" },
+
+  // Vrindavan
+  { pub:"Times of India", cat:["vrindavan"], title:"The 48-Hour City: How Weekend Living Is Changing Vrindavan's Housing Demand", url:"https://timesofindia.indiatimes.com/real-estate/news/the-48-hour-city-how-weekend-living-is-changing-vrindavans-housing-demand/articleshow/134370182.cms" },
+  { pub:"Mid-Day", cat:["vrindavan"], title:"Why Vrindavan Is Emerging as India's Most Valuable Spiritual Real Estate Destination", url:"https://www.mid-day.com/buzzfeed/article/why-vrindavan-is-emerging-as-india-s-most-valuable-spiritual-real-estate-destination-10209" },
+
+  // Noida — Vibe 110
+  { pub:"Business Standard", cat:["noida"], title:"Devika Group's Vibe 110: The Perfect Blend of Location, Luxury and Long-Term Growth", url:"https://www.business-standard.com/content/press-releases-ani/devika-group-s-vibe-110-the-perfect-blend-of-location-luxury-and-long-term-growth-125111301888_1.html" },
+  { pub:"The Wire", cat:["noida"], title:"Devika Vibe 110 Continues to Attract Quality Brands & Boost Retail Demand in Sector 110 Noida", url:"https://thewire.in/ptiprnews/devika-vibe-110-continues-to-attract-quality-brands-boost-retail-demand-in-sector-110-noida" },
+
+  // Sadar Bazar
+  { pub:"IssueWire", cat:["sadar"], title:"Devika Sadar Bazar: The Commercial Gem of New Delhi", url:"https://www.issuewire.com/devika-sadar-bazar-the-commercial-gem-of-new-delhi-1804999551302372" },
+  { pub:"IssueWire", cat:["sadar"], title:"The Best Commercial Retail Shops in Devika Sadar Bazar", url:"https://www.issuewire.com/the-best-commercial-retail-shops-in-devika-sadar-bazar-1723218971205036" }
+];
+
+const TABS = [
+  { id:"all",        label:"All Coverage",    tag:"",                 intro:"Every story in one place — Devika Group across India's leading publications." },
+  { id:"leadership", label:"Ankit Aggarwal",  tag:"Leadership Voice", intro:"Insights on real estate, investment and the industry from Ankit Aggarwal of Devika Group." },
+  { id:"brand",      label:"Devika Group",    tag:"Brand Story",      intro:"Seven decades of trust — the Devika Group legacy, as told by the press." },
+  { id:"vrindavan",  label:"Vrindavan",       tag:"Vrindavan",        intro:"Why Vrindavan is becoming one of India's most sought-after addresses for homebuyers." },
+  { id:"noida",      label:"Vibe 110 Noida",  tag:"Vibe 110 · Noida", intro:"Devika Vibe 110 — Sector 110, Noida's vibrant mixed-use destination, in the news." },
+  { id:"sadar",      label:"Sadar Bazaar",    tag:"Sadar Bazaar",     intro:"Devika Sadar Bazaar — the organised commercial landmark at the heart of Asia's largest wholesale hub." }
+];
+
+const tabsEl  = document.getElementById("pressTabs");
+const gridEl  = document.getElementById("pressGrid");
+const introEl = document.getElementById("pressIntro");
+const tagFor  = id => (TABS.find(t => t.id === id) || {}).tag;
+
+// stats apne aap
+document.getElementById("statArticles").textContent = ARTICLES.length;
+document.getElementById("statPubs").textContent = new Set(ARTICLES.map(a => a.pub)).size;
+document.getElementById("statCats").textContent = TABS.length - 1;
+
+// tabs banao
+TABS.forEach(t => {
+  const n = t.id === "all" ? ARTICLES.length : ARTICLES.filter(a => a.cat.includes(t.id)).length;
+  const b = document.createElement("button");
+  b.className = "press-tab";
+  b.type = "button";
+  b.setAttribute("role", "tab");
+  b.dataset.tab = t.id;
+  b.innerHTML = `${t.label}<span class="count">${String(n).padStart(2, "0")}</span>`;
+  b.addEventListener("click", () => showTab(t.id, true));
+  tabsEl.appendChild(b);
+});
+
+function showTab(id, fromClick) {
+  if (!TABS.some(t => t.id === id)) id = "all";
+
+  tabsEl.querySelectorAll(".press-tab").forEach(b => {
+    const on = b.dataset.tab === id;
+    b.classList.toggle("active", on);
+    b.setAttribute("aria-selected", on);
+    if (on && fromClick) b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+  });
+
+  introEl.textContent = TABS.find(t => t.id === id).intro;
+
+  const list = id === "all" ? ARTICLES : ARTICLES.filter(a => a.cat.includes(id));
+  gridEl.innerHTML = list.map((a, i) => `
+    <a class="press-card" href="${a.url}" target="_blank" rel="noopener" style="animation-delay:${i * 60}ms">
+      <div class="press-top">
+        <div>
+          <div class="press-pub">${a.pub}</div>
+          <span class="press-cat">${tagFor(id === "all" ? a.cat[0] : id)}</span>
+        </div>
+        <span class="press-num">${String(i + 1).padStart(2, "0")}</span>
+      </div>
+      <h3 class="press-title">${a.title}</h3>
+      <span class="project-link">Read Article</span>
+    </a>`).join("");
+
+  // /media#vrindavan jaisa link share kar sakte ho
+  if (fromClick) history.replaceState(null, "", id === "all" ? location.pathname : "#" + id);
+}
+
+showTab(location.hash.slice(1) || "all");
+window.addEventListener("hashchange", () => showTab(location.hash.slice(1)));
+
+/* ---------- Homepage wala common script ---------- */
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            header.classList.toggle('scrolled', window.scrollY > 60);
+        }, { passive: true });
+
+        const navMenu = document.querySelector('.nav-menu');
+        const toggle  = document.querySelector('.mobile-toggle');
+        const closeBtn = document.querySelector('.nav-close');
+        toggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+        if(closeBtn) closeBtn.addEventListener('click', () => navMenu.classList.remove('open'));
+
+        const reveals = document.querySelectorAll('.reveal');
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if(e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        reveals.forEach(el => io.observe(el));
+    </script>
+</body>
+</html>
